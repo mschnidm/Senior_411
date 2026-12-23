@@ -2,6 +2,46 @@
  "posts": [
   {
    "category": "Scam warnings",
+   "date": "2026-12-23",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid024wZMpKP7dDjC1HeuG9JvepC6DdjG6i97nQLEqaHdwZ7v9VyqKoFMpDkkJDuiTrXl/",
+   "object_id": "122111801475575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/advocacy/combat-financial-fraud-guard-act/",
+   "summary": "AARP is urging the Senate to pass anti-fraud bills before the year ends, including the GUARD Act, which already passed the House and would fund training, fraud experts, and technology for state and local police investigating scams. AARP notes Americans age 60 and older reported losing $7.7 billion to fraud in 2025. If you think you have been targeted, call the AARP Fraud Watch Network Helpline at 877-908-3360.",
+   "title": "AARP urges Senate to pass anti-fraud bills"
+  },
+  {
+   "category": "Health & money",
+   "date": "2026-12-23",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid033cP8wMeUb2xdsqFwBbeuyQkvFT6cT8o42X6tnqC5tVk7YhEWE5F4gNeuM82AkzBPl/",
+   "object_id": "122111801097575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/health/healthcare/health-care-legislation-changes/",
+   "summary": "Congress passed a bipartisan bill on December 20 that AARP says could lower prescription drug costs, make hospital prices easier to compare starting in 2028, and extend help for people moving from nursing homes back into their communities through December 31, 2027. It now heads to the President to be signed.",
+   "title": "Bill could lower prescription drug costs"
+  },
+  {
+   "category": "Podcasts",
+   "date": "2026-12-23",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02MguiiPkqHx5ciZdjVifVfuXCLn5iE6m7itfnsYNn7i8ysGJeCjSZ9jSwXnvQZ2uxl/",
+   "object_id": "122111801001575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Rosalind asks how to keep her houseplants alive while visiting her son, Calvin prepares for his January checkup, and June has a money question for her new grandbaby.",
+   "title": "The AI Hotline \u2014 December 23, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-23",
+   "facebook_url": "https://facebook.com/reel/1978515912930115/",
+   "object_id": "122111795817575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "A fake email dressed up as both PayPal and DocuSign is trying to get you to sign in or sign a document \u2014 do not click it; open the real PayPal app or website yourself instead.",
+   "title": "Morning Security Brief \u2014 December 23, 2026"
+  },
+  {
+   "category": "Scam warnings",
    "date": "2026-12-22",
    "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0UsDeZiRfzVcRvQkzmugNisStnfP8sdYRkcnbfe1BaDV7K7hrZLtAjDZqiMqFYdG9l/",
    "object_id": "122111390325575876",
@@ -17,7 +57,7 @@
    "object_id": "122111390079575876",
    "source_name": "AARP New York",
    "source_url": "https://empirereportnewyork.com/aarp-new-york-applauds-law-safeguarding-access-to-heat-electricity-and-water-during-extreme-weather/",
-   "summary": "A new New York state law bars utilities from shutting off residential electricity, heat, or water during extreme weather — 85°F or hotter, or 32°F or colder, counting the day before, the day of, and two days after. AARP New York applauded the signing, saying no older adult on a fixed income should lose essential service in dangerous cold or heat over a bill.",
+   "summary": "A new New York state law bars utilities from shutting off residential electricity, heat, or water during extreme weather \u2014 85\u00b0F or hotter, or 32\u00b0F or colder, counting the day before, the day of, and two days after. AARP New York applauded the signing, saying no older adult on a fixed income should lose essential service in dangerous cold or heat over a bill.",
    "title": "New York law protects heat and power in extreme weather"
   },
   {
@@ -28,7 +68,7 @@
    "source_name": null,
    "source_url": null,
    "summary": "Agnes asks how to buy gift cards safely for her grandchildren, Theo plans a winter road trip to see family, and Paula asks what to do with holiday leftovers.",
-   "title": "The AI Hotline — December 22, 2026"
+   "title": "The AI Hotline \u2014 December 22, 2026"
   },
   {
    "category": "Scam warnings",
@@ -37,8 +77,8 @@
    "object_id": "122111389311575876",
    "source_name": null,
    "source_url": null,
-   "summary": "Brookdale Senior Living says hackers got into some of its computer files. If a breach letter arrives by mail, open it and use only the phone number printed inside — never click a surprise email or text claiming to be about the breach.",
-   "title": "Morning Security Brief — December 22, 2026"
+   "summary": "Brookdale Senior Living says hackers got into some of its computer files. If a breach letter arrives by mail, open it and use only the phone number printed inside \u2014 never click a surprise email or text claiming to be about the breach.",
+   "title": "Morning Security Brief \u2014 December 22, 2026"
   },
   {
    "category": "Health & money",
@@ -48,7 +88,7 @@
    "source_name": "AARP",
    "source_url": "https://www.aarp.org/health/conditions-treatments/early-flu-season-older-adults/",
    "summary": "Flu cases are climbing, and AARP says it is not too late to get a flu shot, especially at 65 or older. A high-dose version is recommended for that age group. Test early if you feel sick and ask quickly about antiviral medicine.",
-   "title": "Flu is climbing — it is not too late for a flu shot"
+   "title": "Flu is climbing \u2014 it is not too late for a flu shot"
   },
   {
    "category": "Health & money",
@@ -57,7 +97,7 @@
    "object_id": "122110983999575876",
    "source_name": "AARP",
    "source_url": "https://www.aarp.org/medicare/senate-passes-prior-authorization-bill/",
-   "summary": "Congress has passed a bill to speed up Medicare Advantage prior authorization — the plan approval often needed before care — and make denials more transparent. AARP reports it is headed to the President, with faster electronic approvals required starting in 2029.",
+   "summary": "Congress has passed a bill to speed up Medicare Advantage prior authorization \u2014 the plan approval often needed before care \u2014 and make denials more transparent. AARP reports it is headed to the President, with faster electronic approvals required starting in 2029.",
    "title": "Medicare Advantage approvals could get faster"
   },
   {
@@ -68,7 +108,7 @@
    "source_name": null,
    "source_url": null,
    "summary": "Miriam fits holiday guests into a one-bedroom apartment, Desmond weighs repairing or replacing an 11-year-old washing machine, and Clara starts gentle strength exercises at home.",
-   "title": "The AI Hotline — December 21, 2026"
+   "title": "The AI Hotline \u2014 December 21, 2026"
   },
   {
    "category": "Scam warnings",
@@ -77,8 +117,8 @@
    "object_id": "122110983369575876",
    "source_name": null,
    "source_url": null,
-   "summary": "If someone calls claiming to be the police and tells you to hand over cash, gold, or jewelry, hang up right away — real police will never send someone to your home to collect it.",
-   "title": "Morning Security Brief — December 21, 2026"
+   "summary": "If someone calls claiming to be the police and tells you to hand over cash, gold, or jewelry, hang up right away \u2014 real police will never send someone to your home to collect it.",
+   "title": "Morning Security Brief \u2014 December 21, 2026"
   },
   {
    "category": "Scam warnings",
@@ -87,8 +127,8 @@
    "object_id": "122110503345575876",
    "source_name": null,
    "source_url": null,
-   "summary": "Quest Diagnostics is mailing breach letters to about 2.45 million people. Open any letter you get, and use only the enrollment details printed in that letter — not a surprise email or text.",
-   "title": "Morning Security Brief — December 20, 2026"
+   "summary": "Quest Diagnostics is mailing breach letters to about 2.45 million people. Open any letter you get, and use only the enrollment details printed in that letter \u2014 not a surprise email or text.",
+   "title": "Morning Security Brief \u2014 December 20, 2026"
   },
   {
    "category": "Health & money",
@@ -97,49 +137,9 @@
    "object_id": "122110504515575876",
    "source_name": "AARP",
    "source_url": "https://www.aarp.org/events/details.try-zumba-gold-for-fitness-and-brain-health.3LNRJ4BD9QL/?src=psn",
-   "summary": "AARP is offering a free Zumba Gold class on December 23 — a lower-intensity, joint-friendly version of Zumba designed for older adults. Check with your doctor before starting a new exercise routine.",
+   "summary": "AARP is offering a free Zumba Gold class on December 23 \u2014 a lower-intensity, joint-friendly version of Zumba designed for older adults. Check with your doctor before starting a new exercise routine.",
    "title": "Free Zumba Gold class on December 23"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-20",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0jDj6pBVTGyNK7sth7MDk6z2i2KQ2HTrzYTeWnZiJpdyS6ZNKJJSyp4vv2KRjrPzxl/",
-   "object_id": "122110503969575876",
-   "source_name": "AARP",
-   "source_url": "https://www.aarp.org/health/conditions-treatments/new-heart-health-guidelines-older-adults.html",
-   "summary": "AARP explains new heart-health guidelines: more than 80 percent of cardiovascular events are preventable. Know your blood pressure, cholesterol, and blood sugar, exercise regularly, eat well, and keep talking with your doctor — especially after age 75.",
-   "title": "New heart-health guidelines: it is never too late"
-  },
-  {
-   "category": "Podcasts",
-   "date": "2026-12-20",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02ToWiwWpeMTixB2pGHY5Edhq7CXqaPnzd968gnC5sQQsq4hQdgfyk9cFff3tY6tNgl/",
-   "object_id": "122110503537575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Lorraine asks who to tip for the holidays, Oscar tames a drawer of receipts with his phone, and Naomi bakes cookie boxes safely for neighbors with nut allergies.",
-   "title": "The AI Hotline — December 20, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-19",
-   "facebook_url": "https://facebook.com/reel/2164273387790504/",
-   "object_id": "122110430403575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Retirement recordkeeper Vestwell says personal information was taken from its platform. If you get a letter about it, do not throw it away, and use only the phone number in the official letter.",
-   "title": "Morning Security Brief — December 19, 2026"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-19",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0XWmTvCJbbmXDmAHPq6ub3Jbme6bW18okcNHagjTB9yxMQgrtK9UB5KT6sw1dgWZpl/",
-   "object_id": "122110430793575876",
-   "source_name": "AARP",
-   "source_url": "https://www.aarp.org/pri/topics/livable-communities/transportation/2026-safe-street-crossings/",
-   "summary": "A new AARP poll of 1,085 adults age 50 and older finds many have changed where and how they walk because of speeding traffic, drivers who do not yield, and uneven sidewalks. More than 8 in 10 favor better lighting and more visible crosswalks.",
-   "title": "Safer street crossings matter for older walkers"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
