@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "category": "Health & money",
+   "date": "2026-12-24",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02PXiby5AcvD4JouZyC8H2UdkxkbGLLbsmU8zt7iTiBeuoJaAECEnrBjUP4fMA9YZTl/",
+   "object_id": "122112139545575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/states/new-york/surveillance-pricing-veto-deals-blow-to-consumers-but-fight-is-far-from-over/",
+   "summary": "AARP New York says Governor Hochul's veto of the One Fair Price Act is a missed opportunity for consumers. The bill would have addressed \"surveillance pricing,\" where companies use your personal data to charge you more for everyday goods and services, while preserving legitimate discounts. AARP New York says it will keep pushing for clear, transparent prices.",
+   "title": "AARP: surveillance-pricing veto hurts consumers"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-24",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0kzH2SfPLDAkiYhdLScxi8yHo5ppGUmgwBS4WEWvHq96ELFWRMpnU9ggkjvgfB61Ql/",
+   "object_id": "122112139179575876",
+   "source_name": "AARP New York",
+   "source_url": "https://www.elderjusticeny.org/news/aarp-nys-thruway",
+   "summary": "More than half of the ATMs at New York State Thruway rest stops double as cryptocurrency ATMs, and 93% prominently advertise payday lending. AARP New York wants the crypto function disabled and the ads removed. No legitimate government agency, utility, or business will demand payment through a cryptocurrency kiosk \u2014 if someone tells you to withdraw cash and feed it into one, stop and verify independently.",
+   "title": "Holiday travel warning: crypto ATMs at Thruway rest stops"
+  },
+  {
+   "category": "Podcasts",
+   "date": "2026-12-24",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0mBrT29PScnmb1Q2anqYmnL5y9YqA2Xi5uzQ4B2QmxiMCRiGccxxjc35K962L9efhl/",
+   "object_id": "122112139101575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Gordon asks how to keep holiday packages safe while he is away, Priscilla learns to use her new air fryer, and Ellis wants to record his life stories for his grandchildren.",
+   "title": "The AI Hotline \u2014 December 24, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-24",
+   "facebook_url": "https://facebook.com/reel/2386809458770905/",
+   "object_id": "122112138909575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Scammers posing as your bank may send a courier to your home to collect your debit card \u2014 no real bank will ever do that, so hang up and call the number on the back of your card.",
+   "title": "Morning Security Brief \u2014 December 24, 2026"
+  },
+  {
    "category": "Scam warnings",
    "date": "2026-12-23",
    "facebook_url": "https://facebook.com/61597276285032/posts/pfbid024wZMpKP7dDjC1HeuG9JvepC6DdjG6i97nQLEqaHdwZ7v9VyqKoFMpDkkJDuiTrXl/",
@@ -99,47 +139,7 @@
    "source_url": "https://www.aarp.org/medicare/senate-passes-prior-authorization-bill/",
    "summary": "Congress has passed a bill to speed up Medicare Advantage prior authorization \u2014 the plan approval often needed before care \u2014 and make denials more transparent. AARP reports it is headed to the President, with faster electronic approvals required starting in 2029.",
    "title": "Medicare Advantage approvals could get faster"
-  },
-  {
-   "category": "Podcasts",
-   "date": "2026-12-21",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid034TxnRfNrYgdzPaHKR4FY2VFGG6mWVggjYZfzDFEvNBzWNKJsE2AND9KKDDbYzXPsl/",
-   "object_id": "122110983891575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Miriam fits holiday guests into a one-bedroom apartment, Desmond weighs repairing or replacing an 11-year-old washing machine, and Clara starts gentle strength exercises at home.",
-   "title": "The AI Hotline \u2014 December 21, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-21",
-   "facebook_url": "https://facebook.com/reel/1761922372223445/",
-   "object_id": "122110983369575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "If someone calls claiming to be the police and tells you to hand over cash, gold, or jewelry, hang up right away \u2014 real police will never send someone to your home to collect it.",
-   "title": "Morning Security Brief \u2014 December 21, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-20",
-   "facebook_url": "https://facebook.com/reel/1688900852780750/",
-   "object_id": "122110503345575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Quest Diagnostics is mailing breach letters to about 2.45 million people. Open any letter you get, and use only the enrollment details printed in that letter \u2014 not a surprise email or text.",
-   "title": "Morning Security Brief \u2014 December 20, 2026"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-20",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0rUd49GEsDBfEiAYZyWnczDRTuR3PxCJr9m2cmU4WSpb52De6yhhv44fkruTnVvnul/",
-   "object_id": "122110504515575876",
-   "source_name": "AARP",
-   "source_url": "https://www.aarp.org/events/details.try-zumba-gold-for-fitness-and-brain-health.3LNRJ4BD9QL/?src=psn",
-   "summary": "AARP is offering a free Zumba Gold class on December 23 \u2014 a lower-intensity, joint-friendly version of Zumba designed for older adults. Check with your doctor before starting a new exercise routine.",
-   "title": "Free Zumba Gold class on December 23"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
