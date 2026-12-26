@@ -2,6 +2,86 @@
  "posts": [
   {
    "category": "Health & money",
+   "date": "2026-12-26",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0Z9ZjfzXn9G3Kb7JkN3UAtKBAGtNy9GB9mPntKyovUr5Y1RiCJUdSwn9NTaQz9bJ8l/",
+   "object_id": "122112889971575876",
+   "source_name": "National Council on Aging (NCOA)",
+   "source_url": "https://www.ncoa.org/article/more-than-a-place-to-shop-how-grocery-stores-can-keep-us-connected/",
+   "summary": "Many older adults who qualify for SNAP food benefits never claim them, though the average benefit for a one-person older household is $192 a month. It is worth checking whether you qualify, and grocery stores can also help you stay connected.",
+   "title": "Your grocery store can help with the food bill"
+  },
+  {
+   "category": "Health & money",
+   "date": "2026-12-26",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02PJwZ3q9Byi5ZpK3VZ4XxedvuxUeqsy1xCUYLuThQwGVypy7KVSpXUrZtK9HBQEu7l/",
+   "object_id": "122112889635575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/health/healthy-living/great-questions-to-ask-once-a-year/",
+   "summary": "Ask once a year what you have stopped doing, what your body has been telling you, whether your medicines are still right, and whether your home still fits who you are now \u2014 small changes caught early are easier to fix.",
+   "title": "A good year-end check-in: questions to ask once a year"
+  },
+  {
+   "category": "Podcasts",
+   "date": "2026-12-26",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0M7vvt7eMsqyGoVuFwVHDBeUH58s2TfVL1JBhb4mrBgL2kQu8LZmHbYaDjCBvH41xl/",
+   "object_id": "122112889521575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Beatrice asks how to declutter kitchen drawers without regrets, Harold wants to keep pipes from freezing in below-zero cold, and Selma asks how to learn enough Spanish to visit her granddaughter in Spain.",
+   "title": "The AI Hotline \u2014 December 26, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-26",
+   "facebook_url": "https://facebook.com/reel/2035091384117277/",
+   "object_id": "122112889101575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "A HelloFresh data breach could make fake delivery or refund messages look very real, so do not tap links in unexpected messages \u2014 check your account through the real app or website instead.",
+   "title": "Morning Security Brief \u2014 December 26, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-25",
+   "facebook_url": "https://facebook.com/reel/41282928021320508/",
+   "object_id": "122112635943575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Ads using friendly senior-sounding names can make a private sales pitch look like a government program, so check the small print before sharing any personal information.",
+   "title": "Morning Security Brief \u2014 December 25, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-25",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid034M5uMYJkwJJrv8ckh4FqzgK9eQz1dHrtFxrWjWHjKBGEwhRshctL4GnSU9uw9Wnnl/",
+   "object_id": "122112632637575876",
+   "source_name": "AARP New York",
+   "source_url": "https://www.aarp.org/states/new-york/aarp-ny-2027-legislative-priorities.html",
+   "summary": "Reported elder-fraud losses in New York topped $408 million in 2025. AARP New York is pushing for bank staff training to spot suspicious transactions, rules for cryptocurrency kiosks, and tax relief for scam victims.",
+   "title": "AARP New York 2027 priorities: fighting elder fraud"
+  },
+  {
+   "category": "Health & money",
+   "date": "2026-12-25",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02EoRLijrYqUETCqmZ8J3sGwYcnm5TLtR1y5t62DQ9CTAdzACq8VLPGY8oFPcVDWBhl/",
+   "object_id": "122112608649575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/pri/topics/technology/internet-media-devices/2027-technology-trends-older-adults/",
+   "summary": "AARP's Tech Trends study found AI use among adults 50-plus rose from 30% in 2025 to 44% in 2026, but trust stays low: only 19% trust AI for financial information. Always double-check money advice with a person you trust.",
+   "title": "Older adults are using more technology \u2014 and more AI"
+  },
+  {
+   "category": "Podcasts",
+   "date": "2026-12-25",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02HFwUiTRYCRCXeYmmoDSfmvh9LJj7rRCLM7TxCCGHQZweGxHGQJq5wMCCwa8NB7WKl/",
+   "object_id": "122112608523575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Merry Christmas! Lorraine asks how to set up a new tablet for video calls, Felix wants better coffee at home without the coffee-shop bill, and Nadine asks how to exchange a too-small sweater gracefully.",
+   "title": "The AI Hotline \u2014 December 25, 2026"
+  },
+  {
+   "category": "Health & money",
    "date": "2026-12-24",
    "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02PXiby5AcvD4JouZyC8H2UdkxkbGLLbsmU8zt7iTiBeuoJaAECEnrBjUP4fMA9YZTl/",
    "object_id": "122112139545575876",
@@ -59,87 +139,7 @@
    "source_url": "https://www.aarp.org/health/healthcare/health-care-legislation-changes/",
    "summary": "Congress passed a bipartisan bill on December 20 that AARP says could lower prescription drug costs, make hospital prices easier to compare starting in 2028, and extend help for people moving from nursing homes back into their communities through December 31, 2027. It now heads to the President to be signed.",
    "title": "Bill could lower prescription drug costs"
-  },
-  {
-   "category": "Podcasts",
-   "date": "2026-12-23",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02MguiiPkqHx5ciZdjVifVfuXCLn5iE6m7itfnsYNn7i8ysGJeCjSZ9jSwXnvQZ2uxl/",
-   "object_id": "122111801001575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Rosalind asks how to keep her houseplants alive while visiting her son, Calvin prepares for his January checkup, and June has a money question for her new grandbaby.",
-   "title": "The AI Hotline \u2014 December 23, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-23",
-   "facebook_url": "https://facebook.com/reel/1978515912930115/",
-   "object_id": "122111795817575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "A fake email dressed up as both PayPal and DocuSign is trying to get you to sign in or sign a document \u2014 do not click it; open the real PayPal app or website yourself instead.",
-   "title": "Morning Security Brief \u2014 December 23, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-22",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0UsDeZiRfzVcRvQkzmugNisStnfP8sdYRkcnbfe1BaDV7K7hrZLtAjDZqiMqFYdG9l/",
-   "object_id": "122111390325575876",
-   "source_name": "AARP Texas",
-   "source_url": "https://www.aarp.org/states/texas/aarp-texas-takes-fight-against-crypto-atm-fraud-to-state-capitol/",
-   "summary": "Scammers posing as government officials or police pressure people to withdraw cash and feed it into a cryptocurrency kiosk, and once sent it is very hard to get back. AARP Texas reports Texans lost $56.8 million to these scams in 2025. Government agencies and law enforcement will never demand payment through a crypto kiosk.",
-   "title": "Never pay a \"government official\" at a crypto kiosk"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-22",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02wdXjiSyAFAoFhrYkp37j6hQSEVsNY9SHXNyDQ3wxbUmCD4QW4GEfSBhBnz5sQaq2l/",
-   "object_id": "122111390079575876",
-   "source_name": "AARP New York",
-   "source_url": "https://empirereportnewyork.com/aarp-new-york-applauds-law-safeguarding-access-to-heat-electricity-and-water-during-extreme-weather/",
-   "summary": "A new New York state law bars utilities from shutting off residential electricity, heat, or water during extreme weather \u2014 85\u00b0F or hotter, or 32\u00b0F or colder, counting the day before, the day of, and two days after. AARP New York applauded the signing, saying no older adult on a fixed income should lose essential service in dangerous cold or heat over a bill.",
-   "title": "New York law protects heat and power in extreme weather"
-  },
-  {
-   "category": "Podcasts",
-   "date": "2026-12-22",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid029pfeqwn2sUnQpwt7gZmPuE4wabwQCFJ8jeJWkvbhmoV1wQaiQiwCXps49YV9kUUel/",
-   "object_id": "122111389857575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Agnes asks how to buy gift cards safely for her grandchildren, Theo plans a winter road trip to see family, and Paula asks what to do with holiday leftovers.",
-   "title": "The AI Hotline \u2014 December 22, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-22",
-   "facebook_url": "https://facebook.com/reel/2037421193620665/",
-   "object_id": "122111389311575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Brookdale Senior Living says hackers got into some of its computer files. If a breach letter arrives by mail, open it and use only the phone number printed inside \u2014 never click a surprise email or text claiming to be about the breach.",
-   "title": "Morning Security Brief \u2014 December 22, 2026"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-21",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0jSitoXwjbDHgbEdTtvc5qDQcWpaS99ExRPnZQdp2shciNe2xYJo8VSGx8eCCeVzdl/",
-   "object_id": "122110984125575876",
-   "source_name": "AARP",
-   "source_url": "https://www.aarp.org/health/conditions-treatments/early-flu-season-older-adults/",
-   "summary": "Flu cases are climbing, and AARP says it is not too late to get a flu shot, especially at 65 or older. A high-dose version is recommended for that age group. Test early if you feel sick and ask quickly about antiviral medicine.",
-   "title": "Flu is climbing \u2014 it is not too late for a flu shot"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-21",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0w1voX8YbMH28SViz2GncXpVua57p4vxAu1RGe1tcYns57B5Zx7JB5nnHHVWJuyJol/",
-   "object_id": "122110983999575876",
-   "source_name": "AARP",
-   "source_url": "https://www.aarp.org/medicare/senate-passes-prior-authorization-bill/",
-   "summary": "Congress has passed a bill to speed up Medicare Advantage prior authorization \u2014 the plan approval often needed before care \u2014 and make denials more transparent. AARP reports it is headed to the President, with faster electronic approvals required starting in 2029.",
-   "title": "Medicare Advantage approvals could get faster"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-26"
 }
