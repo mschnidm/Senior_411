@@ -2,6 +2,46 @@
  "posts": [
   {
    "category": "Health & money",
+   "date": "2026-12-29",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02EDTWQeh3UGeojQEZRdidqbdJwhrUPNux6bPan8Y6xW4P5vu57q8Y2T2pP2ZRGwVHl/",
+   "object_id": "122113953393575876",
+   "source_name": "National Council on Aging (NCOA)",
+   "source_url": "https://www.ncoa.org/article/what-are-the-costs-of-original-medicare-parts-a-b/",
+   "summary": "For 2027, most people will pay $209.40 a month for Medicare Part B, up from $202.90 in 2026. The Part B deductible is $292 and the Part A hospital deductible is $1,776 per benefit period, while most people still pay $0 for Part A.",
+   "title": "What Original Medicare Parts A and B will cost in 2027"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-29",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0jDjNbmXZWY7GFfVEQnbR5LE2roQuwwPY7NiXZ7tk1CeT6bFinkzK8aZw4yjdFCBDl/",
+   "object_id": "122113952973575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/money/scams-fraud/impostor.html",
+   "summary": "Criminals may pose as Social Security, Medicare, the IRS, a bank, or even a family member. Watch for urgency, demands to pay only by wire, gift card or crypto, and unsolicited calls even when caller ID looks real. Confirm independently using a number you find yourself; the free AARP Fraud Watch Network Helpline is 877-908-3360.",
+   "title": "Impostor scams: spotting someone pretending to be Social Security, Medicare or family"
+  },
+  {
+   "category": "Podcasts",
+   "date": "2026-12-29",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0uUAMCtYrdBdC18ah5yL7fNw7PSjSePWNbtn2xrJEZXSG4tDh3pFL9KcTiYWnv3jkl/",
+   "object_id": "122113952643575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Imogene asks about starting a $50-a-month emergency fund, Deshawn about moving more without hurting his knees, and Yolanda about returning to paid work.",
+   "title": "The AI Hotline \u2014 December 29, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-29",
+   "facebook_url": "https://facebook.com/reel/3915815911904795/",
+   "object_id": "122113952379575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Beware texts, emails and ads promising $3,000 in senior assistance you never applied for. Researchers could not trace that program to any law or government office, so do not share your Social Security, Medicare or bank numbers.",
+   "title": "Morning Security Brief \u2014 December 29, 2026"
+  },
+  {
+   "category": "Health & money",
    "date": "2026-12-28",
    "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02yPKPyDVvCgktc1TetX1JdCkYHLhpvyG1dNNAbHCrkPmcCy7eTwZ3qc4DyeR3Dsvkl/",
    "object_id": "122113552803575876",
@@ -99,47 +139,7 @@
    "source_url": "https://www.aarp.org/health/healthy-living/great-questions-to-ask-once-a-year/",
    "summary": "Ask once a year what you have stopped doing, what your body has been telling you, whether your medicines are still right, and whether your home still fits who you are now \u2014 small changes caught early are easier to fix.",
    "title": "A good year-end check-in: questions to ask once a year"
-  },
-  {
-   "category": "Podcasts",
-   "date": "2026-12-26",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0M7vvt7eMsqyGoVuFwVHDBeUH58s2TfVL1JBhb4mrBgL2kQu8LZmHbYaDjCBvH41xl/",
-   "object_id": "122112889521575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Beatrice asks how to declutter kitchen drawers without regrets, Harold wants to keep pipes from freezing in below-zero cold, and Selma asks how to learn enough Spanish to visit her granddaughter in Spain.",
-   "title": "The AI Hotline \u2014 December 26, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-26",
-   "facebook_url": "https://facebook.com/reel/2035091384117277/",
-   "object_id": "122112889101575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "A HelloFresh data breach could make fake delivery or refund messages look very real, so do not tap links in unexpected messages \u2014 check your account through the real app or website instead.",
-   "title": "Morning Security Brief \u2014 December 26, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-25",
-   "facebook_url": "https://facebook.com/reel/41282928021320508/",
-   "object_id": "122112635943575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Ads using friendly senior-sounding names can make a private sales pitch look like a government program, so check the small print before sharing any personal information.",
-   "title": "Morning Security Brief \u2014 December 25, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-25",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid034M5uMYJkwJJrv8ckh4FqzgK9eQz1dHrtFxrWjWHjKBGEwhRshctL4GnSU9uw9Wnnl/",
-   "object_id": "122112632637575876",
-   "source_name": "AARP New York",
-   "source_url": "https://www.aarp.org/states/new-york/aarp-ny-2027-legislative-priorities.html",
-   "summary": "Reported elder-fraud losses in New York topped $408 million in 2025. AARP New York is pushing for bank staff training to spot suspicious transactions, rules for cryptocurrency kiosks, and tax relief for scam victims.",
-   "title": "AARP New York 2027 priorities: fighting elder fraud"
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
