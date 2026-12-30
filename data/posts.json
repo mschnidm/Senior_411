@@ -2,6 +2,46 @@
  "posts": [
   {
    "category": "Health & money",
+   "date": "2026-12-30",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02d1mtH2JRrGTPjcKiQDkSkfKNfxSB3kGB15o8y8tr8NznzazAPcfQYMaReDs1Zvj8l/",
+   "object_id": "122114263881575876",
+   "source_name": "National Council on Aging (NCOA)",
+   "source_url": "https://www.ncoa.org/article/pneumonia-causes-symptoms-and-what-older-adults-should-know/",
+   "summary": "After 65, pneumonia may show up as sudden confusion, unusual weakness, or a lower-than-normal temperature instead of a high fever. Keeping vaccines current helps lower risk; severe trouble breathing, chest pain, or new confusion means seek emergency care right away.",
+   "title": "Pneumonia after 65 can look different \u2014 know the warning signs"
+  },
+  {
+   "category": "Health & money",
+   "date": "2026-12-30",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid027SX9wvS8sr2Ki5JSbw4ajPJJ6jtgdPymrsmohCx4b1369X1kx359t4fM8Kefn3vBl/",
+   "object_id": "122114263713575876",
+   "source_name": "AARP",
+   "source_url": "https://www.aarp.org/press/releases/2026-12-28-aarp-poll-new-congress-must-address-health-care-costs-protect-social-security-and-tackle-affordability-for-older",
+   "summary": "In a new AARP poll, 64% of older Americans say they worry about their personal finances and 81% want Congress to address rising prices, with groceries and health care at the top. Also, 82% of voters 50+ want Social Security protected from cuts, and 93% want Medicare drug price negotiation expanded.",
+   "title": "AARP poll: older Americans want action on prices, health care and Social Security"
+  },
+  {
+   "category": "Podcasts",
+   "date": "2026-12-30",
+   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0Ngo6YunMUfifJMBbhAXZWSLQZ6Nzjk6YgVZdSAJ9z7wJhit8DaD3kMN7Yj7UHYNwl/",
+   "object_id": "122114263563575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Marjorie asks about choosing hearing aids without wasting money, Felix about easy bean meals for one, and Tamika about asking for a four-day workweek to help her father.",
+   "title": "The AI Hotline \u2014 December 30, 2026"
+  },
+  {
+   "category": "Scam warnings",
+   "date": "2026-12-30",
+   "facebook_url": "https://facebook.com/reel/1572423491388488/",
+   "object_id": "122114260323575876",
+   "source_name": null,
+   "source_url": null,
+   "summary": "Beware AI robocalls offering free medical supplies \u2014 the caller wants your Medicare number to bill for equipment you never received, so never give that number to someone who called you unexpectedly.",
+   "title": "Morning Security Brief \u2014 December 30, 2026"
+  },
+  {
+   "category": "Health & money",
    "date": "2026-12-29",
    "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02EDTWQeh3UGeojQEZRdidqbdJwhrUPNux6bPan8Y6xW4P5vu57q8Y2T2pP2ZRGwVHl/",
    "object_id": "122113953393575876",
@@ -99,47 +139,7 @@
    "source_url": "https://www.aarp.org/social-security/faq/income-affect-medicare-premium/",
    "summary": "If your 2025 income was $112,000 or less for an individual ($224,000 for a married couple filing jointly), you will pay the standard 2027 Part B rate of $209.40 a month; higher incomes pay more, and you can ask Social Security for an adjustment after a life-changing event like losing a job or a spouse.",
    "title": "Will your income raise your Medicare premium in 2027?"
-  },
-  {
-   "category": "Podcasts",
-   "date": "2026-12-27",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid028NuUqujVrEqs4UroG4MhWPsMaGqTzsQKbcrrM2XWr3hprdoNyQ5kgeNLvu63EBZpl/",
-   "object_id": "122113199061575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "Terrence asks about rental-car insurance add-ons, Annette about holiday leftovers, and Roland about keeping passwords in a paper notebook.",
-   "title": "The AI Hotline \u2014 December 27, 2026"
-  },
-  {
-   "category": "Scam warnings",
-   "date": "2026-12-27",
-   "facebook_url": "https://facebook.com/reel/1202974569048659/",
-   "object_id": "122113198647575876",
-   "source_name": null,
-   "source_url": null,
-   "summary": "A caller pretending to be from your bank may send a stranger to your door to collect your debit card \u2014 your bank will never do that, so hang up and call the number on the back of your card yourself.",
-   "title": "Morning Security Brief \u2014 December 27, 2026"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-26",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid0Z9ZjfzXn9G3Kb7JkN3UAtKBAGtNy9GB9mPntKyovUr5Y1RiCJUdSwn9NTaQz9bJ8l/",
-   "object_id": "122112889971575876",
-   "source_name": "National Council on Aging (NCOA)",
-   "source_url": "https://www.ncoa.org/article/more-than-a-place-to-shop-how-grocery-stores-can-keep-us-connected/",
-   "summary": "Many older adults who qualify for SNAP food benefits never claim them, though the average benefit for a one-person older household is $192 a month. It is worth checking whether you qualify, and grocery stores can also help you stay connected.",
-   "title": "Your grocery store can help with the food bill"
-  },
-  {
-   "category": "Health & money",
-   "date": "2026-12-26",
-   "facebook_url": "https://facebook.com/61597276285032/posts/pfbid02PJwZ3q9Byi5ZpK3VZ4XxedvuxUeqsy1xCUYLuThQwGVypy7KVSpXUrZtK9HBQEu7l/",
-   "object_id": "122112889635575876",
-   "source_name": "AARP",
-   "source_url": "https://www.aarp.org/health/healthy-living/great-questions-to-ask-once-a-year/",
-   "summary": "Ask once a year what you have stopped doing, what your body has been telling you, whether your medicines are still right, and whether your home still fits who you are now \u2014 small changes caught early are easier to fix.",
-   "title": "A good year-end check-in: questions to ask once a year"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
